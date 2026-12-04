@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大學端報名｜中壢高商 高三科系講座</title>
+<meta name="description" content="桃園市立中壢高商 高三科系講座 大學端報名表">
+<link rel="icon" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--green:#123D33;--green2:#1E5B4C;--gold:#D8B44A;--bg:#EEF2EF;--line:#D5DFDA;--ink:#1B2421;--muted:#56635E;--soft:#E3F0EA;--warn-bg:#FBF3E6;--warn-line:#E8CFA3;--warn:#6B4E0E}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;font-size:15px;line-height:1.6}
+  a{color:var(--green2)} a:hover{color:var(--green)}
+  h1,h2,h3{margin:0}
+  .serif{font-family:'Noto Serif TC',serif}
+  .top{background:var(--green);color:#fff;padding:22px 18px 26px}
+  .top .in{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand img{width:46px;height:46px;flex:0 0 46px;border-radius:50%;background:#fff;padding:2px}
+  .brand .t{font-size:13px;color:#B9D0C7;line-height:1.5}
+  .top h1{font-family:'Noto Serif TC',serif;font-size:25px;line-height:1.35}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;font-size:13px}
+  .chips span{padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.12)}
+  .wrap{max-width:760px;margin:0 auto;padding:16px 16px 36px;display:flex;flex-direction:column;gap:16px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .card h2{font-size:16px;color:var(--green);margin-bottom:10px}
+  .muted{color:var(--muted);font-size:13px}
+  .note{font-size:13.5px;line-height:1.75;color:#3E4A45;margin:0}
+  label.f{display:flex;flex-direction:column;gap:6px;font-size:13.5px;font-weight:500}
+  input[type=text],input[type=email],input[type=tel],input:not([type]),select,textarea{min-height:44px;border:1px solid #C9D6D0;border-radius:10px;padding:0 12px;font:inherit;font-weight:400;background:#fff;color:var(--ink);width:100%}
+  textarea{padding:10px 12px;resize:vertical}
+  input:focus,select:focus,textarea:focus,button:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 16px}
+  .btn{min-height:48px;border:0;border-radius:12px;background:var(--green);color:#fff;font:inherit;font-size:15.5px;font-weight:700;cursor:pointer;padding:0 18px}
+  .btn:disabled{opacity:.5;cursor:not-allowed}
+  .btn.ghost{background:#fff;color:var(--green);border:1px solid #9FB8AD;font-weight:500}
+  .btn.dash{background:#fff;color:var(--green);border:1px dashed var(--green2);font-weight:500}
+  .btn.sm{min-height:36px;font-size:13.5px;padding:0 12px;border-radius:9px}
+  .opt{display:flex;align-items:flex-start;gap:12px;padding:12px 14px;border-radius:12px;background:#fff;border:1px solid var(--line);cursor:pointer}
+  .opt.on{border:2px solid var(--green2);padding:11px 13px}
+  .opt.dis{opacity:.55;cursor:not-allowed}
+  .opt input{margin:3px 0 0;width:18px;height:18px;accent-color:var(--green2);flex:0 0 18px}
+  .opt .nm{display:block;font-size:15px;font-weight:500}
+  .opt.on .nm{font-weight:700}
+  .opt .sub{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+  .opt .left{font-size:12px;color:var(--muted);white-space:nowrap;margin-top:3px}
+  .opt .left.full{color:#8A3B12;font-weight:700}
+  .warnbox{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:12px;padding:14px;color:#5A3E0A;font-size:14px}
+  .okbox{background:var(--soft);border:1px solid #B7D3C6;border-radius:12px;padding:14px;color:var(--green);font-size:14px}
+  .errbox{background:#FCEDEA;border:1px solid #EDBFB6;border-radius:12px;padding:14px;color:#7A2414;font-size:14px}
+  .pill{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;white-space:nowrap}
+  .foot{text-align:center;font-size:12px;color:var(--muted);padding:0 16px 24px}
+  .loading{padding:40px 16px;text-align:center;color:var(--muted)}
+  .hide{display:none!important}
+  table.t{width:100%;border-collapse:collapse;font-size:14px}
+  table.t th{text-align:left;color:var(--muted);font-size:12.5px;font-weight:500;padding:8px}
+  table.t td{padding:10px 8px;border-top:1px solid #E4EBE7;vertical-align:top}
+  .scroll{overflow-x:auto}
+  .spin{width:34px;height:34px;border:4px solid #D5DFDA;border-top-color:var(--green2);border-radius:50%;animation:sp .8s linear infinite;margin:0 auto}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  #busy{position:fixed;inset:0;background:rgba(238,242,239,.86);display:flex;align-items:center;justify-content:center;z-index:999;padding:24px}
+  #busy .box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 28px;text-align:center;max-width:300px;box-shadow:0 6px 24px rgba(18,61,51,.12)}
+  #busy .msg{margin-top:14px;font-weight:500;color:var(--green)}
+  #busy .sub{margin-top:4px;font-size:13px;color:var(--muted)}
+  @media (prefers-reduced-motion:reduce){.spin{animation-duration:2.4s}}
+
+
+  .pick{min-height:40px;padding:0 14px;border-radius:999px;font:inherit;font-size:13.5px;cursor:pointer;border:1px solid #C9D6D0;background:#fff;color:var(--green)}
+  .pick.first{background:var(--green);border-color:var(--green);color:#fff}
+  .pick.second{background:#F7EDD0;border-color:#B8912F;color:#5A3E0A}
+  fieldset.dept{margin:0;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px}
+  fieldset.dept legend{padding:0 6px;font-size:13.5px;font-weight:700;color:var(--green2)}
+  .dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px 12px}
+  .dgrid label{display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:#3E4A45}
+  .row{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14.5px}
+  .row label{display:flex;gap:6px;align-items:center;min-height:36px}
+  .row input,.chk input{accent-color:var(--green2);width:17px;height:17px}
+  .chk{display:flex;gap:8px;align-items:flex-start;font-size:14.5px}
+  .chk input{margin-top:4px}
+</style>
+<script src="config.js"></script>
+</head>
+<body>
+<!-- © 中壢高商實習處就業組 -->
+<div id="app"><div class="loading"><div class="spin" aria-hidden="true"></div><div style="margin-top:14px">系統載入中，請稍候…</div></div></div>
+<script>
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  function call(fn, ...args) {
+    return new Promise((ok, fail) => {
+      google.script.run.withSuccessHandler(ok).withFailureHandler(e => fail(e && e.message ? e.message : String(e)))[fn](...args);
+    });
+  }
+  function topBar(title, sub, chips) {
+    return `<header class="top"><div class="in">
+      <div class="brand"><img src="${esc(BOOT.logo)}" alt="中壢高商校徽"><div class="t">${sub || '桃園市立中壢高商・實習處'}</div></div>
+      <h1>${title}</h1>
+      ${chips && chips.length ? `<div class="chips">${chips.map(c => `<span>${esc(c)}</span>`).join('')}</div>` : ''}
+    </div></header>`;
+  }
+  // 等待畫面：送出資料時蓋住整個畫面，避免重複按、也讓學生知道系統正在處理
+  function showBusy(msg) {
+    hideBusy();
+    document.body.insertAdjacentHTML('beforeend', `<div id="busy" role="status" aria-live="polite"><div class="box"><div class="spin" aria-hidden="true"></div>
+      <div class="msg">${esc(msg || '系統處理中')}</div><div class="sub">請稍候幾秒，不要關閉或重新整理頁面</div></div></div>`);
+  }
+  function hideBusy() { const b = document.getElementById('busy'); if (b) b.remove(); }
+  // 有等待畫面的呼叫：成功或失敗都會自動關掉等待畫面
+  function callBusy(msg, fn, ...args) {
+    showBusy(msg);
+    return call(fn, ...args).then(r => { hideBusy(); return r; }, e => { hideBusy(); throw e; });
+  }
+  const loadingHtml = msg => `<div class="loading"><div class="spin" aria-hidden="true"></div><div style="margin-top:14px">${esc(msg || '系統載入中，請稍候…')}</div></div>`;
+  const footer = () => `<footer class="foot">© 中壢高商實習處就業組・03-4929871 分機 1513</footer>`;
+
+const C = window.LECTURE_CONFIG || {};
+const BOOT = { logo: 'img/logo.png', phone: C.OFFICE_PHONE || '03-4929871 分機 1513', version: 'github' };
+const DEMO = {
+  title: '115 學年度高三科系講座', date: '', deadline: '', open: true,
+  notice: '每校以一場次為原則，請安排 3 個學系以上（商管群招生僅 1–2 系者請於備註說明）。截止後由本校實習處聯繫確認。',
+  schools: ['國立臺北科技大學', '致理科技大學'], slots: [{ code: '1', label: '時段一 08:30–10:00' }, { code: '2', label: '時段二 10:30–12:00' }, { code: '3', label: '時段三 13:25–14:55' }]
+};
+async function apiGet() {
+  if (!C.API_URL) return DEMO;
+  const r = await fetch(C.API_URL + '?api=uniInit');
+  const j = await r.json();
+  if (!j.ok) throw new Error(j.error || '讀取失敗');
+  return j.data;
+}
+async function apiPost(form) {
+  if (!C.API_URL) { await new Promise(r => setTimeout(r, 800)); return { ok: true }; }
+  const r = await fetch(C.API_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'uniSubmit', website: form.website, form }) });
+  const j = await r.json();
+  return j.ok ? { ok: true } : { ok: false, msg: j.error || '送出失敗，請稍後再試。' };
+}
+
+let cfg = null, first = '', second = '', nDept = 3, sent = false;
+
+function load() {
+  apiGet().then(c => { cfg = c; render(); })
+    .catch(e => { $('#app').innerHTML = `<main class="wrap"><div class="errbox">${esc(e)}</div></main>`; });
+}
+
+function deptBlock(i) {
+  return `<fieldset class="dept"><legend>系所 ${i}${i <= 3 ? ' *' : '（選填）'}</legend><div class="dgrid">
+    <label>系所全名<input data-k="dept" data-i="${i}" placeholder="例：資訊與財金管理系"></label>
+    <label>講師姓名<input data-k="name" data-i="${i}"></label>
+    <label>職稱<select data-k="title" data-i="${i}"><option>教授</option><option>副教授</option><option>助理教授</option><option>講師</option><option>系主任</option><option>其他</option></select></label>
+    <label>手機<input type="tel" data-k="phone" data-i="${i}"></label>
+  </div></fieldset>`;
+}
+
+function render(msg) {
+  const c = cfg;
+  const chips = [c.date ? `活動日 ${c.date}` : '', c.deadline ? `報名截止 ${c.deadline}` : '', '每場 90 分鐘'].filter(Boolean);
+  const head = topBar(`${esc(c.title)}<br>大學端報名表`, '桃園市立中壢高商・實習處', chips);
+  if (sent) {
+    $('#app').innerHTML = head + `<main class="wrap"><div class="okbox"><b>報名已送出，謝謝您！</b><br>確認信已寄到您填寫的 Email。報名截止後，本校實習處將與您聯繫確認場次。<br>洽詢電話：${esc(BOOT.phone)}</div></main>` + footer();
+    return;
+  }
+  if (!c.open) {
+    $('#app').innerHTML = head + `<main class="wrap"><div class="warnbox">報名已截止。如需協助，請來電 ${esc(BOOT.phone)}。</div></main>` + footer();
+    return;
+  }
+  $('#app').innerHTML = head + `<main class="wrap">
+    <section class="card"><p class="note">${esc(c.notice)}<br>洽詢：${esc(BOOT.phone)}</p></section>
+    ${msg ? `<div class="errbox">${esc(msg)}</div>` : ''}
+    <section class="card"><h2>1. 學校與聯絡人</h2><div class="grid">
+      <label class="f">學校名稱 *<select id="school"><option value="">請選擇學校</option>${c.schools.map(s => `<option>${esc(s)}</option>`).join('')}<option value="__other">其他（請填寫）</option></select></label>
+      <label class="f hide" id="otherWrap">學校全名 *<input id="schoolOther"></label>
+      <label class="f">聯絡人姓名 *<input id="contact"></label>
+      <label class="f">聯絡人職稱 *<input id="contactTitle"></label>
+      <label class="f">聯絡電話（含分機）*<input type="tel" id="phone" placeholder="例：02-2771-2171 #1108"></label>
+      <label class="f" style="grid-column:1/-1">聯絡人 Email *<input type="email" id="email"></label>
+    </div></section>
+    <section class="card"><h2>2. 希望場次</h2><div style="display:flex;flex-direction:column;gap:10px">
+      ${c.slots.map(s => `<div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--line);border-radius:12px">
+        <span style="flex:1 1 200px;font-weight:500">${esc(s.label)}</span>
+        <button type="button" class="pick ${first === s.code ? 'first' : ''}" data-f="${esc(s.code)}" aria-pressed="${first === s.code}">第一志願</button>
+        <button type="button" class="pick ${second === s.code ? 'second' : ''}" data-s="${esc(s.code)}" aria-pressed="${second === s.code}">第二志願</button></div>`).join('')}
+    </div></section>
+    <section class="card" style="display:flex;flex-direction:column;gap:12px">
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px"><h2 style="margin:0">3. 宣導系所與講師</h2><span class="muted">講師資料用於感謝狀與公文，請填全名</span></div>
+      <div id="depts" style="display:flex;flex-direction:column;gap:12px">${Array.from({ length: nDept }, (_, i) => deptBlock(i + 1)).join('')}</div>
+      ${nDept < 5 ? '<button type="button" class="btn dash" id="add">＋ 新增系所（最多 5 個）</button>' : ''}
+    </section>
+    <section class="card" style="display:flex;flex-direction:column;gap:12px"><h2 style="margin:0">4. 到校安排</h2>
+      <fieldset style="margin:0;border:0;padding:0"><legend class="f" style="font-size:13.5px;font-weight:500;margin-bottom:4px">是否開車到校（需臨時停車證）</legend>
+        <div class="row"><label><input type="radio" name="car" value="是">是</label><label><input type="radio" name="car" value="否">否</label></div></fieldset>
+      <fieldset style="margin:0;border:0;padding:0"><legend style="font-size:13.5px;font-weight:500;margin-bottom:4px">簡報需求（可複選）</legend>
+        <div class="row"><label><input type="checkbox" name="need" value="自備筆電">自備筆電</label><label><input type="checkbox" name="need" value="需要喇叭">需要喇叭</label><label><input type="checkbox" name="need" value="需要網路">需要網路</label></div></fieldset>
+      <label class="chk"><input type="checkbox" id="gift">會寄送給學生的小禮物或文宣到校</label>
+      <label class="chk"><input type="checkbox" id="photo">同意活動照片刊登於本校網站</label>
+      <label class="f">備註<textarea id="note" rows="3"></textarea></label>
+    </section>
+    <div style="position:absolute;left:-9999px" aria-hidden="true"><label>網站<input id="website" tabindex="-1" autocomplete="off"></label></div>
+    <button class="btn" id="send">送出報名</button>
+  </main>` + footer();
+  bind();
+}
+
+let saved = {};
+function snapshot() {
+  saved = {};
+  document.querySelectorAll('input,select,textarea').forEach(el => {
+    const k = el.id || (el.dataset.k ? el.dataset.k + el.dataset.i : el.name + ':' + el.value);
+    saved[k] = el.type === 'checkbox' || el.type === 'radio' ? el.checked : el.value;
+  });
+}
+function restore() {
+  document.querySelectorAll('input,select,textarea').forEach(el => {
+    const k = el.id || (el.dataset.k ? el.dataset.k + el.dataset.i : el.name + ':' + el.value);
+    if (!(k in saved)) return;
+    if (el.type === 'checkbox' || el.type === 'radio') el.checked = saved[k]; else el.value = saved[k];
+  });
+  toggleOther();
+}
+function rerender(msg) { snapshot(); render(msg); restore(); if (msg) window.scrollTo(0, 0); }
+function toggleOther() { const o = $('#school') && $('#school').value === '__other'; if ($('#otherWrap')) $('#otherWrap').classList.toggle('hide', !o); }
+
+function bind() {
+  document.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { first = b.dataset.f; if (second === first) second = ''; rerender(); });
+  document.querySelectorAll('[data-s]').forEach(b => b.onclick = () => { second = b.dataset.s; if (first === second) first = ''; rerender(); });
+  if ($('#add')) $('#add').onclick = () => { nDept = Math.min(5, nDept + 1); rerender(); };
+  $('#school').onchange = toggleOther;
+  $('#send').onclick = submit;
+}
+
+function submit() {
+  const v = id => ($('#' + id) ? $('#' + id).value.trim() : '');
+  const school = v('school') === '__other' ? v('schoolOther') : v('school');
+  const depts = [];
+  for (let i = 1; i <= nDept; i++) {
+    const g = k => (document.querySelector(`[data-k="${k}"][data-i="${i}"]`) || {}).value || '';
+    depts.push({ dept: g('dept').trim(), name: g('name').trim(), title: g('title'), phone: g('phone').trim() });
+  }
+  const car = document.querySelector('input[name=car]:checked');
+  const f = {
+    school, contact: v('contact'), contactTitle: v('contactTitle'), phone: v('phone'), email: v('email'),
+    first, second, depts, car: car ? car.value : '',
+    needs: Array.from(document.querySelectorAll('input[name=need]:checked')).map(x => x.value),
+    gift: $('#gift').checked, photo: $('#photo').checked, note: v('note')
+  };
+  if (!school || !f.contact || !f.contactTitle || !f.phone || !f.email) return rerender('請填寫學校與聯絡人的所有欄位。');
+  if (!first) return rerender('請選擇第一志願場次。');
+  if (depts.filter(d => d.dept).length < 1) return rerender('請至少填寫一個宣導系所。');
+  const btn = $('#send'); btn.disabled = true; btn.textContent = '送出中…';
+  f.website = ($('#website') || {}).value || '';
+  showBusy('正在送出報名資料');
+  apiPost(f).then(r => { hideBusy(); return r; }, e => { hideBusy(); throw e; }).then(r => {
+    if (!r.ok) { btn.disabled = false; btn.textContent = '送出報名'; return rerender(r.msg); }
+    sent = true; render(); window.scrollTo(0, 0);
+  }).catch(e => { btn.disabled = false; btn.textContent = '送出報名'; rerender(e); });
+}
+
+load();
+</script>
+</body>
+</html>
